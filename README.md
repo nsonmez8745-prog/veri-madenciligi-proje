@@ -7,8 +7,8 @@
 | **Rota** | Sınıflandırma |
 | **Veri seti** | [Census-Income (KDD)](https://archive.ics.uci.edu/dataset/117/census+income+kdd), UCI ML Repository, CC BY 4.0 |
 | **Ekip** | DataMiners |
-| **Rapor** | `report/IsmailHakkiOruc_23040301184_DataMiners_FET445_ProjectReport.pdf` |
-| **Sunum** | [YouTube bağlantısı] · `video/IsmailHakkiOruc_23040301184_DataMiners_FET445_Presentation.pptx` |
+| **Rapor** | `report/BeratEfeNamlı_24040301001_IsmailHakkiOruc_23040301184_DataMiners_FET445_ProjectReport.pdf` |
+| **Sunum** | (https://www.youtube.com/watch?v=7vFzz5Q1TwM) · `video/BeratEfeNamlı_24040301001_IsmailHakkiOruc_23040301184_DataMiners_FET445_Presentation.pptx` |
 
 ## Ekip
 
