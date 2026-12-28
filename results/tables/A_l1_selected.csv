@@ -1,0 +1,157 @@
+Kodlanmış öznitelik,L1 katsayısı,Ham sütun,Seçildi
+wage_per_hour,-0.1139218839817965,wage_per_hour,True
+capital_gains,1.0225976558096266,capital_gains,True
+capital_losses,0.18979317565067308,capital_losses,True
+dividends_from_stocks,0.47228297107393613,dividends_from_stocks,True
+net_capital,0.0,net_capital,False
+age,0.5288540556076077,age,True
+num_persons_worked_for_employer,0.32662135950056415,num_persons_worked_for_employer,True
+weeks_worked_in_year,0.6188957582446839,weeks_worked_in_year,True
+has_capital_gain,-3.4229262812551293,has_capital_gain,True
+has_dividends,-0.2747108185008026,has_dividends,True
+full_year_worker,0.13881641196865208,full_year_worker,True
+is_us_born,0.0,is_us_born,False
+parent_foreign_born,0.0,parent_foreign_born,False
+education,0.7388453128310803,education,True
+class_of_worker_Federal government,0.0,class_of_worker,False
+class_of_worker_Local government,-0.11872136800739116,class_of_worker,True
+class_of_worker_Never worked,0.0,class_of_worker,False
+class_of_worker_Not in universe,0.0,class_of_worker,False
+class_of_worker_Private,-0.14757239832044874,class_of_worker,True
+class_of_worker_Self-employed-incorporated,0.5923953411491211,class_of_worker,True
+class_of_worker_Self-employed-not incorporated,0.0,class_of_worker,False
+class_of_worker_State government,-0.41188384945426065,class_of_worker,True
+class_of_worker_Without pay,0.0,class_of_worker,False
+enroll_in_edu_inst_last_wk_College or university,0.0,enroll_in_edu_inst_last_wk,False
+enroll_in_edu_inst_last_wk_High school,0.0,enroll_in_edu_inst_last_wk,False
+enroll_in_edu_inst_last_wk_Not in universe,0.0,enroll_in_edu_inst_last_wk,False
+marital_stat_Divorced,0.0,marital_stat,False
+marital_stat_Married-A F spouse present,0.0,marital_stat,False
+marital_stat_Married-civilian spouse present,-0.09642999566648544,marital_stat,True
+marital_stat_Married-spouse absent,0.0,marital_stat,False
+marital_stat_Never married,-0.3331965867899343,marital_stat,True
+marital_stat_Separated,0.0,marital_stat,False
+marital_stat_Widowed,0.0,marital_stat,False
+major_industry_code_Agriculture,0.0,major_industry_code,False
+major_industry_code_Business and repair services,0.0,major_industry_code,False
+major_industry_code_Communications,0.0,major_industry_code,False
+major_industry_code_Construction,0.0,major_industry_code,False
+major_industry_code_Education,-0.4482787855082892,major_industry_code,True
+major_industry_code_Entertainment,0.0,major_industry_code,False
+major_industry_code_Finance insurance and real estate,0.0,major_industry_code,False
+major_industry_code_Forestry and fisheries,0.0,major_industry_code,False
+major_industry_code_Hospital services,0.0,major_industry_code,False
+major_industry_code_Manufacturing-durable goods,0.0,major_industry_code,False
+major_industry_code_Manufacturing-nondurable goods,0.0,major_industry_code,False
+major_industry_code_Medical except hospital,0.0,major_industry_code,False
+major_industry_code_Mining,0.0,major_industry_code,False
+major_industry_code_Not in universe or children,0.0,major_industry_code,False
+major_industry_code_Other professional services,-0.029994802679102994,major_industry_code,True
+major_industry_code_Personal services except private HH,0.0,major_industry_code,False
+major_industry_code_Private household services,0.0,major_industry_code,False
+major_industry_code_Public administration,0.0,major_industry_code,False
+major_industry_code_Retail trade,-0.3977890475488899,major_industry_code,True
+major_industry_code_Social services,-0.2643624412138987,major_industry_code,True
+major_industry_code_Transportation,0.06208084234857403,major_industry_code,True
+major_industry_code_Utilities and sanitary services,0.03437431690217321,major_industry_code,True
+major_industry_code_Wholesale trade,0.0,major_industry_code,False
+major_industry_code_infrequent_sklearn,0.0,major_industry_code,False
+major_occupation_code_Adm support including clerical,-0.5497752965652087,major_occupation_code,True
+major_occupation_code_Executive admin and managerial,0.1922754446517046,major_occupation_code,True
+major_occupation_code_Farming forestry and fishing,0.0,major_occupation_code,False
+major_occupation_code_Handlers equip cleaners etc ,-0.23808695918593226,major_occupation_code,True
+major_occupation_code_Machine operators assmblrs & inspctrs,-0.20101331108496187,major_occupation_code,True
+major_occupation_code_Not in universe,0.0,major_occupation_code,False
+major_occupation_code_Other service,-0.6809229205631719,major_occupation_code,True
+major_occupation_code_Precision production craft & repair,0.0,major_occupation_code,False
+major_occupation_code_Private household services,0.0,major_occupation_code,False
+major_occupation_code_Professional specialty,0.026965569565610827,major_occupation_code,True
+major_occupation_code_Protective services,0.0,major_occupation_code,False
+major_occupation_code_Sales,0.19868245265079434,major_occupation_code,True
+major_occupation_code_Technicians and related support,0.0,major_occupation_code,False
+major_occupation_code_Transportation and material moving,0.0,major_occupation_code,False
+major_occupation_code_infrequent_sklearn,0.0,major_occupation_code,False
+race_Amer Indian Aleut or Eskimo,0.0,race,False
+race_Asian or Pacific Islander,0.0,race,False
+race_Black,-0.08909676167795774,race,True
+race_Other,0.0,race,False
+race_White,0.0,race,False
+hispanic_origin_All other,0.0473371658466682,hispanic_origin,True
+hispanic_origin_Central or South American,0.0,hispanic_origin,False
+hispanic_origin_Chicano,0.0,hispanic_origin,False
+hispanic_origin_Cuban,0.0,hispanic_origin,False
+hispanic_origin_Do not know,0.0,hispanic_origin,False
+hispanic_origin_Mexican (Mexicano),0.0,hispanic_origin,False
+hispanic_origin_Mexican-American,0.0,hispanic_origin,False
+hispanic_origin_NA,0.0,hispanic_origin,False
+hispanic_origin_Other Spanish,0.0,hispanic_origin,False
+hispanic_origin_Puerto Rican,0.0,hispanic_origin,False
+sex_Female,-0.9854058341697526,sex,True
+sex_Male,0.0,sex,False
+member_of_a_labor_union_No,-0.09245274388823453,member_of_a_labor_union,True
+member_of_a_labor_union_Not in universe,-0.22950232896603906,member_of_a_labor_union,True
+member_of_a_labor_union_Yes,0.11301036605789265,member_of_a_labor_union,True
+reason_for_unemployment_Job leaver,0.0,reason_for_unemployment,False
+reason_for_unemployment_Job loser - on layoff,0.0,reason_for_unemployment,False
+reason_for_unemployment_New entrant,0.0,reason_for_unemployment,False
+reason_for_unemployment_Not in universe,0.0,reason_for_unemployment,False
+reason_for_unemployment_Other job loser,0.0,reason_for_unemployment,False
+reason_for_unemployment_Re-entrant,0.0,reason_for_unemployment,False
+full_or_part_time_employment_stat_Children or Armed Forces,-0.0619225184508591,full_or_part_time_employment_stat,True
+full_or_part_time_employment_stat_Full-time schedules,0.011520319001068178,full_or_part_time_employment_stat,True
+full_or_part_time_employment_stat_Not in labor force,0.0,full_or_part_time_employment_stat,False
+full_or_part_time_employment_stat_PT for econ reasons usually FT,0.0,full_or_part_time_employment_stat,False
+full_or_part_time_employment_stat_PT for econ reasons usually PT,0.0,full_or_part_time_employment_stat,False
+full_or_part_time_employment_stat_PT for non-econ reasons usually FT,0.0,full_or_part_time_employment_stat,False
+full_or_part_time_employment_stat_Unemployed full-time,0.0,full_or_part_time_employment_stat,False
+full_or_part_time_employment_stat_Unemployed part- time,0.0,full_or_part_time_employment_stat,False
+tax_filer_stat_Head of household,0.09519156116824089,tax_filer_stat,True
+tax_filer_stat_Joint both 65+,-0.07884122728434576,tax_filer_stat,True
+tax_filer_stat_Joint both under 65,0.21673860061170472,tax_filer_stat,True
+tax_filer_stat_Joint one under 65 & one 65+,0.0,tax_filer_stat,False
+tax_filer_stat_Nonfiler,-0.8213134564037499,tax_filer_stat,True
+tax_filer_stat_Single,0.0,tax_filer_stat,False
+region_of_previous_residence_Abroad,0.0,region_of_previous_residence,False
+region_of_previous_residence_Midwest,-0.06202910113842603,region_of_previous_residence,True
+region_of_previous_residence_Northeast,0.0,region_of_previous_residence,False
+region_of_previous_residence_Not in universe,0.0,region_of_previous_residence,False
+region_of_previous_residence_South,0.0,region_of_previous_residence,False
+region_of_previous_residence_West,0.0,region_of_previous_residence,False
+detailed_household_summary_in_household_Child 18 or older,-0.6547448496369582,detailed_household_summary_in_household,True
+detailed_household_summary_in_household_Child under 18 never married,0.0,detailed_household_summary_in_household,False
+detailed_household_summary_in_household_Group Quarters- Secondary individual,0.0,detailed_household_summary_in_household,False
+detailed_household_summary_in_household_Householder,0.18035042209936344,detailed_household_summary_in_household,True
+detailed_household_summary_in_household_Nonrelative of householder,0.0,detailed_household_summary_in_household,False
+detailed_household_summary_in_household_Other relative of householder,0.0,detailed_household_summary_in_household,False
+detailed_household_summary_in_household_Spouse of householder,0.0,detailed_household_summary_in_household,False
+detailed_household_summary_in_household_infrequent_sklearn,0.0,detailed_household_summary_in_household,False
+live_in_this_house_1_year_ago_No,-0.195374441908686,live_in_this_house_1_year_ago,True
+live_in_this_house_1_year_ago_Not in universe under 1 year old,0.0,live_in_this_house_1_year_ago,False
+live_in_this_house_1_year_ago_Yes,0.0,live_in_this_house_1_year_ago,False
+family_members_under_18_Both parents present,0.0,family_members_under_18,False
+family_members_under_18_Father only present,0.0,family_members_under_18,False
+family_members_under_18_Mother only present,0.0,family_members_under_18,False
+family_members_under_18_Neither parent present,0.0,family_members_under_18,False
+family_members_under_18_Not in universe,0.0,family_members_under_18,False
+citizenship_Foreign born- Not a citizen of U S ,0.0,citizenship,False
+citizenship_Foreign born- U S citizen by naturalization,0.0,citizenship,False
+citizenship_Native- Born abroad of American Parent(s),0.0,citizenship,False
+citizenship_Native- Born in Puerto Rico or U S Outlying,0.0,citizenship,False
+citizenship_Native- Born in the United States,0.0,citizenship,False
+own_business_or_self_employed_0,-0.18918079393105044,own_business_or_self_employed,True
+own_business_or_self_employed_1,0.31326807128864215,own_business_or_self_employed,True
+own_business_or_self_employed_2,-0.20300766113863566,own_business_or_self_employed,True
+fill_inc_questionnaire_for_veterans_admin_No,0.0,fill_inc_questionnaire_for_veterans_admin,False
+fill_inc_questionnaire_for_veterans_admin_Not in universe,-0.22275846519746706,fill_inc_questionnaire_for_veterans_admin,True
+fill_inc_questionnaire_for_veterans_admin_Yes,0.0,fill_inc_questionnaire_for_veterans_admin,False
+veterans_benefits_1,0.0,veterans_benefits,False
+veterans_benefits_2,-0.1554293613096135,veterans_benefits,True
+year_94,0.0,year,False
+year_95,0.0,year,False
+detailed_industry_recode,0.6534194033949324,detailed_industry_recode,True
+detailed_occupation_recode,2.884805055880444,detailed_occupation_recode,True
+state_of_previous_residence,0.0,state_of_previous_residence,False
+detailed_household_and_family_stat,0.0,detailed_household_and_family_stat,False
+country_of_birth_father,0.0,country_of_birth_father,False
+country_of_birth_mother,0.0,country_of_birth_mother,False
+country_of_birth_self,0.0,country_of_birth_self,False

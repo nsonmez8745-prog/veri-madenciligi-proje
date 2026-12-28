@@ -1,0 +1,3 @@
+﻿PR-AUC (ÇD),Tüm öznitelikler (156),"L1 (≈ 50, A yolu)","MI (20, B yolu)"
+HistGradientBoosting,0.675 ± 0.006,0.676 ± 0.005,0.670 ± 0.006
+Lojistik regresyon,0.619 ± 0.004,0.617 ± 0.005,0.579 ± 0.008

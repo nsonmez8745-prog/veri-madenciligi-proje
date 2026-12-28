@@ -1,0 +1,43 @@
+﻿Sütun,Açıklama,Tür,Birim / kategoriler,Eksik (%),'Not in universe' (%),Rol
+age,Yaş,sayısal (sürekli),yıl; 0–90,0.0,0.0,öznitelik
+class_of_worker,"Çalışan sınıfı (özel sektör, kamu, serbest çalışan vb.)",kategorik (nominal),"9 düzey: Not in universe, Private, Self-employed-not incorporated…",0.0,50.24,öznitelik
+detailed_industry_recode,Ayrıntılı sektör kodu,kategorik (sayı kodlu),"52 düzey: 0, 33, 43…",0.0,0.0,öznitelik
+detailed_occupation_recode,Ayrıntılı meslek kodu,kategorik (sayı kodlu),"47 düzey: 0, 2, 26…",0.0,0.0,öznitelik
+education,En yüksek eğitim düzeyi,sıralı,"17 düzey: High school graduate, Children, Some college but no degree…",0.0,0.0,öznitelik
+wage_per_hour,Saatlik ücret,sayısal (sürekli),$ / saat; 0–9999,0.0,0.0,öznitelik
+enroll_in_edu_inst_last_wk,Geçen hafta bir eğitim kurumuna kayıtlı mı,kategorik (nominal),"3 düzey: Not in universe, High school, College or university",0.0,93.69,öznitelik
+marital_stat,Medeni durum,kategorik (nominal),"7 düzey: Never married, Married-civilian spouse present, Divorced…",0.0,0.0,öznitelik
+major_industry_code,Ana sektör grubu,kategorik (nominal),"24 düzey: Not in universe or children, Retail trade, Manufacturing-durable goods…",0.0,0.0,öznitelik
+major_occupation_code,Ana meslek grubu,kategorik (nominal),"15 düzey: Not in universe, Adm support including clerical, Professional specialty…",0.0,50.46,öznitelik
+race,Irk,kategorik (nominal),"5 düzey: White, Black, Asian or Pacific Islander…",0.0,0.0,"öznitelik (hassas, adalet analizi)"
+hispanic_origin,Hispanik köken,kategorik (nominal),"10 düzey: All other, Mexican-American, Mexican (Mexicano)…",0.0,0.0,"öznitelik (hassas, adalet analizi)"
+sex,Cinsiyet,ikili,"2 düzey: Female, Male",0.0,0.0,"öznitelik (hassas, adalet analizi)"
+member_of_a_labor_union,Sendika üyeliği,kategorik (nominal),"3 düzey: Not in universe, No, Yes",0.0,90.45,öznitelik
+reason_for_unemployment,İşsizlik nedeni,kategorik (nominal),"6 düzey: Not in universe, Other job loser, Re-entrant…",0.0,96.96,öznitelik
+full_or_part_time_employment_stat,Tam / yarı zamanlı çalışma durumu,kategorik (nominal),"8 düzey: Children or Armed Forces, Full-time schedules, Not in labor force…",0.0,0.0,öznitelik
+capital_gains,Sermaye kazancı,sayısal (sürekli),$; 0–99999,0.0,0.0,öznitelik
+capital_losses,Sermaye kaybı,sayısal (sürekli),$; 0–4608,0.0,0.0,öznitelik
+dividends_from_stocks,Hisse senedi temettü geliri,sayısal (sürekli),$; 0–99999,0.0,0.0,öznitelik
+tax_filer_stat,Vergi beyannamesi durumu,kategorik (nominal),"6 düzey: Nonfiler, Joint both under 65, Single…",0.0,0.0,öznitelik
+region_of_previous_residence,Önceki ikamet bölgesi,kategorik (nominal),"6 düzey: Not in universe, South, West…",0.0,92.09,öznitelik
+state_of_previous_residence,Önceki ikamet eyaleti,kategorik (nominal),"50 düzey: Not in universe, California, Utah…",0.35,92.09,öznitelik
+detailed_household_and_family_stat,Hane ve ailedeki ayrıntılı konum,kategorik (nominal),"38 düzey: Householder, Child <18 never marr not in subfamily, Spouse of householder…",0.0,0.0,öznitelik
+detailed_household_summary_in_household,Hanedeki konumun özeti,kategorik (nominal),"8 düzey: Householder, Child under 18 never married, Spouse of householder…",0.0,0.0,öznitelik
+instance_weight,Örnekleme ağırlığı (kişinin temsil ettiği nüfus),sayısal (sürekli),kişi; 37.87–18656.3,0.0,0.0,dışarıda bırakılan: UCI: sınıflandırıcıda kullanılmamalı (örnekleme ağırlığı)
+migration_code_change_in_msa,Göç: metropol alanı değişikliği,kategorik (nominal),"9 düzey: Nonmover, MSA to MSA, NonMSA to nonMSA…",49.97,0.76,dışarıda bırakılan: 1995 kayıtlarında %100 eksik
+migration_code_change_in_reg,Göç: bölge değişikliği,kategorik (nominal),"8 düzey: Nonmover, Same county, Different county same state…",49.97,0.76,dışarıda bırakılan: 1995 kayıtlarında %100 eksik
+migration_code_move_within_reg,Göç: bölge içi taşınma,kategorik (nominal),"9 düzey: Nonmover, Same county, Different county same state…",49.97,0.76,dışarıda bırakılan: 1995 kayıtlarında %100 eksik
+live_in_this_house_1_year_ago,Bir yıl önce aynı evde mi yaşıyordu,kategorik (nominal),"3 düzey: Not in universe under 1 year old, Yes, No",0.0,0.0,öznitelik
+migration_prev_res_in_sunbelt,Göç: önceki ikamet Sun Belt bölgesinde mi,kategorik (nominal),"3 düzey: Not in universe, No, Yes",49.97,42.13,dışarıda bırakılan: 1995 kayıtlarında %100 eksik
+num_persons_worked_for_employer,İşverende çalışan kişi sayısı (kodlu),sayısal (sayım),kişi (0–6 kodlu); 0–6,0.0,0.0,öznitelik
+family_members_under_18,18 yaş altı kişiler için ebeveyn durumu,kategorik (nominal),"5 düzey: Not in universe, Both parents present, Mother only present…",0.0,72.29,öznitelik
+country_of_birth_father,Babanın doğum ülkesi,kategorik (nominal),"42 düzey: United-States, Mexico, Puerto-Rico…",3.36,0.0,öznitelik
+country_of_birth_mother,Annenin doğum ülkesi,kategorik (nominal),"42 düzey: United-States, Mexico, Puerto-Rico…",3.07,0.0,öznitelik
+country_of_birth_self,Kişinin doğum ülkesi,kategorik (nominal),"42 düzey: United-States, Mexico, Puerto-Rico…",1.7,0.0,"öznitelik (hassas, adalet analizi)"
+citizenship,Vatandaşlık durumu,kategorik (nominal),"5 düzey: Native- Born in the United States, Foreign born- Not a citizen of U S , Foreign born- U S citizen by naturalization…",0.0,0.0,"öznitelik (hassas, adalet analizi)"
+own_business_or_self_employed,Kendi işi var mı / serbest çalışan mı (kodlu),kategorik (sayı kodlu),"3 düzey: 0, 2, 1",0.0,0.0,öznitelik
+fill_inc_questionnaire_for_veterans_admin,Gaziler İdaresi anketini doldurdu mu,kategorik (nominal),"3 düzey: Not in universe, No, Yes",0.0,99.01,öznitelik
+veterans_benefits,Gazi yardımı durumu (kodlu),kategorik (sayı kodlu),"3 düzey: 2, 0, 1",0.0,0.0,öznitelik
+weeks_worked_in_year,Yıl içinde çalışılan hafta sayısı,sayısal (sayım),hafta; 0–52,0.0,0.0,öznitelik
+year,Anket yılı,ikili,"2 düzey: 94, 95",0.0,0.0,öznitelik
+income,Yıllık gelir sınıfı,ikili,"2 düzey: - 50000., 50000+.",0.0,0.0,hedef (y = 1: 50000+.)
